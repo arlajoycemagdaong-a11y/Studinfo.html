@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<students>
+
+    <student>
+        <firstname>Dwin Aguiluz</firstname>
+        <middlename>Ilidan</middlename>
+        <lastname>Aguila</lastname>
+        <id>001</id>
+        <course>BSIT</course>
+        <year>2</year>
+    </student>
+
+    <student>
+        <firstname>Levy</firstname>
+        <middlename>Lopez</middlename>
+        <lastname>Manzano</lastname>
+        <id>002</id>
+        <course>BSCS</course>
+        <year>1</year>
+    </student>
+
+    <student>
+        <firstname>Clarbin</firstname>
+        <middlename>Garcia</middlename>
+        <lastname>Mastorillas</lastname>
+        <id>003</id>
+        <course>BSHM</course>
+        <year>4</year>
+    </student>
+
+</students>
